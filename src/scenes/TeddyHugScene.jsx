@@ -21,7 +21,7 @@ function Teddy({ hugKey }) {
 export default function TeddyHugScene({ hugKey, onHug, onRestart }) {
   const [hugging, setHugging] = useState(false);
   const hug = () => { setHugging(true); onHug(); window.setTimeout(() => setHugging(false), 950); };
-  return <section className="scene centered-scene teddy-scene"><Confetti count={32} /><p className="eyebrow">One final little surprise</p><h1>Happy Birthday,<br /><em>Akanksha! ❤️</em></h1>
+  return <section className="scene centered-scene teddy-scene"><Confetti count={32} /><p className="eyebrow">One final little surprise</p><h1>Happy Birthday,<br /><em>Akansha! ❤️</em></h1>
     <div className={`teddy-stage ${hugging ? "hugging" : ""}`}><div className="teddy-halo" /><Teddy hugKey={hugKey} /><span className="floating-heart heart-a">♥</span><span className="floating-heart heart-b">♥</span><span className="floating-heart heart-c">♥</span></div>
     <p className="script-line">Sending you the biggest birthday hug ever!</p><p className="muted">Here's to a year full of good things, good people, and very good memories.</p>
     <div className="teddy-actions"><PrimaryButton onClick={hug}>Give Me Another Hug 🤗</PrimaryButton><PrimaryButton secondary onClick={onRestart}><RotateCcw size={16} /> Relive the Birthday Magic</PrimaryButton></div>

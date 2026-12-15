@@ -18,7 +18,7 @@ export default function CurtainScene({ opened, giftOpen, onOpenCurtains, onOpenG
       {opened && <div className="reveal-content">
         <Confetti count={30} />
         <p className="eyebrow">A day made brighter</p>
-        <motion.h1 initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: .25 }}>Happy Birthday,<br /><em>Akanksha!</em></motion.h1>
+        <motion.h1 initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: .25 }}>Happy Birthday,<br /><em>Akansha!</em></motion.h1>
         <p className="script-line">A little birthday adventure, just for you.</p>
         <motion.button className={`gift-illustration ${giftOpen ? "gift-open" : ""}`} onClick={onOpenGift} aria-label="Open birthday gift" whileHover={{ y: -5, rotate: -2 }} whileTap={{ scale: .94 }}>
           <span className="gift-bow bow-one" /><span className="gift-bow bow-two" /><span className="gift-lid" /><span className="gift-box"><i /></span><span className="gift-spark">✧</span>

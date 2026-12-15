@@ -13,7 +13,7 @@ function Flower({ flower, index, selected, onClick }) {
 export default function BouquetScene({ selected, onSelect, onNext }) {
   const flower = flowerMessages.find((f) => f.id === selected);
   return <section className="scene bouquet-scene">
-    <div className="bouquet-copy"><p className="eyebrow">A little something to make you bloom</p><h1>It's officially your day,<br/><em>Happy Birthday Akanksha.</em></h1>
+    <div className="bouquet-copy"><p className="eyebrow">A little something to make you bloom</p><h1>It's officially your day,<br/><em>Happy Birthday Akansha.</em></h1>
       {/* <p className="bouquet-main">And somehow, you're 28 already.</p> */}
       <p className="muted">Here's a little something to make your day bloom.</p>
       <p className="pick-prompt">Pick a flower <span>🌸</span></p>

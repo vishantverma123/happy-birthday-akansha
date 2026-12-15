@@ -39,7 +39,7 @@ export const flowerMessages = [
   }
 ];
 
-export const birthdayLetter = `Happy Birthday, Akanksha! ❤️
+export const birthdayLetter = `Happy Birthday, Akansha! ❤️
 
 If I could wish one beautiful thing for you today, it would be that you always see yourself through my eyes — because to me, you are one of the most beautiful blessings life could ever give.
 

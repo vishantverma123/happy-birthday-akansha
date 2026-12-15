@@ -1,4 +1,4 @@
-# Akanksha's Birthday Surprise 🎂
+# Akansha's Birthday Surprise 🎂
 
 A responsive, 10-scene birthday adventure built with React, Vite, Motion, Lucide React, CSS, and SVG.
 
@@ -11,7 +11,7 @@ npm run dev
 
 Open the local URL printed by Vite.
 
-## Add Akanksha's photos
+## Add Akansha's photos
 
 1. Create `public/images/` if it does not exist.
 2. Add four image files named `rohit-1.jpg`, `rohit-2.jpg`, `rohit-3.jpg`, and `rohit-4.jpg`.
